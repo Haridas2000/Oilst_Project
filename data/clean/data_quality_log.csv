@@ -1,0 +1,10 @@
+step,rows_affected,detail
+orders,8,status 'delivered' but no delivery date: delivery metrics left blank
+orders,0,delivery date before purchase date: delivery date set to blank
+customers,3345,"customer_id rows collapsed into customer_unique_id (same person, several orders)"
+payments,3,dropped payment rows with type 'not_defined'
+reviews,551,duplicate reviews for the same order: kept the latest
+orders,775,"orders with no items (mostly canceled/unavailable): kept in fact_orders, revenue = 0"
+orders,349,"outside 2017-01-01..2018-08-31 (partial months): flagged, not deleted"
+products,610,missing category: set to 'Unknown'
+products,2,categories missing from translation file: translated manually
